@@ -36,7 +36,6 @@
 }
 
 html {
-    min-width: 320px;
     background: var(--bg-primary);
     scroll-behavior: smooth;
 }

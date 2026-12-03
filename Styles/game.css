@@ -81,7 +81,7 @@
     align-items: center;
     justify-content: center;
     gap: 0;
-    margin: 8px auto 16px;
+    margin: 40px auto 20px;
 }
 
 .scroll-cue span {
@@ -336,6 +336,12 @@
     margin: 0 0 12px;
 }
 
+.special-cherry-asset {
+    width: 82px;
+    height: 82px;
+    margin: 0 0 12px;
+}
+
 .collectibles-asset {
     width: 300px;
     max-width: 100%;
@@ -458,6 +464,7 @@
 
 .boosters {
     display: flex;
+    flex-wrap: wrap;
     align-items: flex-start;
     justify-content: center;
     gap: 14px;
