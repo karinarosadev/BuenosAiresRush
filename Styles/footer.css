@@ -1,0 +1,27 @@
+.site-footer {
+    display: flex;
+    min-height: 64px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px clamp(24px, 3.5vw, 56px);
+    border-top: 1px solid var(--border-subtle);
+    background: var(--bg-primary);
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.site-footer span:first-child {
+    color: var(--text-primary);
+    font-family: var(--font-display);
+    font-weight: 900;
+}
+
+@media (max-width: 520px) {
+    .site-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,205 @@
+.site-header {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    width: 100%;
+    max-width: 1280px;
+    min-height: 104px;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    gap: 32px;
+    padding: 20px 5%;
+    margin: 0 auto;
+    color: var(--text-primary);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: clamp(14px, 2.2vw, 28px);
+    color: var(--text-primary);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.brand-affiliates {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex: 0 0 auto;
+}
+
+.brand-team,
+.site-nav a,
+.button,
+.team-card h2 {
+    font-family: var(--font-display);
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.brand-team {
+    align-self: flex-end;
+    font-size: clamp(20px, 1.8vw, 24px);
+    letter-spacing: -0.02em;
+    margin-bottom: 3px;
+}
+
+.brand-partner-logo {
+    display: block;
+    width: clamp(100px, 8.5vw, 120px);
+    height: auto;
+    flex: 0 0 auto;
+    object-fit: contain;
+    outline: 1px solid transparent;
+    outline-offset: 3px;
+    transition: outline-color 200ms ease;
+}
+
+.brand-lottery-logo {
+    display: block;
+    width: clamp(86px, 7.5vw, 104px);
+    height: auto;
+    flex: 0 0 auto;
+    object-fit: contain;
+    outline: 1px solid transparent;
+    outline-offset: 3px;
+    transition: outline-color 200ms ease;
+}
+
+.brand:hover .brand-partner-logo,
+.brand:hover .brand-lottery-logo {
+    outline-color: var(--accent-team);
+}
+
+.site-nav {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(26px, 4vw, 58px);
+}
+
+.site-nav a {
+    position: relative;
+    font-size: clamp(15px, 1.55vw, 20px);
+    text-decoration: none;
+    transition: color 200ms ease;
+}
+
+.site-nav a::after {
+    position: absolute;
+    right: 0;
+    bottom: -6px;
+    left: 0;
+    height: 2px;
+    background: var(--action-primary);
+    content: "";
+    transform: scaleX(0);
+    transition: transform 200ms ease;
+}
+
+.site-nav a:hover::after,
+.site-nav a:focus-visible::after,
+.site-nav a[aria-current="page"]::after {
+    transform: scaleX(1);
+}
+
+.nav-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    align-content: center;
+    justify-items: center;
+    gap: 5px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 4px;
+    background: transparent;
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.nav-toggle span:not(.visually-hidden) {
+    width: 20px;
+    height: 2px;
+    background: currentColor;
+    transition: background-color 200ms ease;
+}
+
+@media (max-width: 760px) {
+    .site-header {
+        min-height: 78px;
+        padding: 16px 5%;
+    }
+
+    .brand {
+        gap: 12px;
+    }
+
+    .brand-team {
+        font-size: 20px;
+    }
+
+    .nav-toggle {
+        display: grid;
+    }
+
+    .site-nav {
+        position: absolute;
+        top: calc(100% - 1px);
+        right: 16px;
+        left: 16px;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 18px;
+        border: 1px solid var(--border-subtle);
+        background: var(--bg-surface);
+        box-shadow: 0 12px 24px var(--bg-primary);
+    }
+
+    .site-nav.is-open {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .site-nav a {
+        padding: 14px 0;
+        font-size: 17px;
+    }
+
+    .site-nav a + a {
+        border-top: 1px solid var(--border-subtle);
+    }
+}
+
+@media (max-width: 410px) {
+    .brand {
+        gap: 7px;
+    }
+
+    .brand-team {
+        font-size: 18px;
+    }
+
+    .brand-affiliates {
+        gap: 3px;
+    }
+
+    .brand-partner-logo {
+        width: clamp(80px, 25vw, 94px);
+    }
+
+    .brand-lottery-logo {
+        width: clamp(68px, 23vw, 86px);
+    }
+
+    .brand {
+        gap: 6px;
+    }
+
+    .site-header {
+        gap: 8px;
+    }
+}

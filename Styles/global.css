@@ -1,0 +1,78 @@
+@font-face {
+    font-family: "Archivo";
+    src: url("../assets/fonts/Archivo-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Archivo ExtraCondensed";
+    src: url("../assets/fonts/Archivo-ExtraCondensed-Bold.ttf") format("truetype");
+    font-weight: 700 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    color-scheme: dark;
+    --bg-primary: #141414;
+    --bg-surface: #1E1E1E;
+    --border-subtle: rgba(254, 255, 243, 0.16);
+    --text-primary: #fefff3;
+    --text-secondary: rgba(254, 255, 243, 0.75);
+    --action-primary: #8eef29;
+    --action-primary-text: #141414;
+    --accent-home: #ffd400;
+    --accent-gameplay: #8eef29;
+    --accent-team: #ff73cd;
+    --semantic-danger: #fc3d24;
+    --font-body: "Archivo", Arial, sans-serif;
+    --font-display: "Archivo ExtraCondensed", "Arial Narrow", Impact, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+    background: var(--bg-primary);
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    color: var(--text-primary);
+    background: var(--bg-primary);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+}
+
+:focus-visible {
+    outline: 2px solid var(--action-primary);
+    outline-offset: 3px;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+    transition: color 200ms ease, background-color 200ms ease, border-color 200ms ease;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
