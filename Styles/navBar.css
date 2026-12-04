@@ -25,7 +25,7 @@
 
 .brand-affiliates {
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     gap: 4px;
     flex: 0 0 auto;
 }
@@ -40,23 +40,17 @@
 }
 
 .brand-team {
+    display: inline-block;
     align-self: flex-end;
     font-size: clamp(20px, 1.8vw, 24px);
     letter-spacing: -0.02em;
-    margin-bottom: 3px;
+    line-height: 0.8;
+    margin-bottom: 7px;
 }
 
 .brand-partner-logo {
     display: block;
     width: clamp(100px, 8.5vw, 120px);
-    height: auto;
-    flex: 0 0 auto;
-    object-fit: contain;
-}
-
-.brand-lottery-logo {
-    display: block;
-    width: clamp(86px, 7.5vw, 104px);
     height: auto;
     flex: 0 0 auto;
     object-fit: contain;
@@ -178,10 +172,6 @@
 
     .brand-partner-logo {
         width: clamp(80px, 25vw, 94px);
-    }
-
-    .brand-lottery-logo {
-        width: clamp(68px, 23vw, 86px);
     }
 
     .brand {
